@@ -15,14 +15,14 @@
    "entry_price": 73080.4,
    "ts": 1787270724.966266
   },
-  "funding_earned": 8.847540581183999,
-  "last_funding_ts": 1787414400000,
+  "funding_earned": 9.125217221183998,
+  "last_funding_ts": 1787443200000,
   "don_position": {
    "side": 1,
    "qty": 0.012,
    "entry": 68783.0,
    "best": 78584.2,
-   "stop": 74620.4869804947,
+   "stop": 74748.03791045936,
    "ts": 1787155521.9195483
   }
  },
@@ -641,6 +641,15 @@
     "rate": 0.0001,
     "earned_usdt": 0.2775,
     "cum_usdt": 8.85
+   }
+  },
+  {
+   "ts": "2026-08-23 00:05:11",
+   "kind": "FUNDING",
+   "detail": {
+    "rate": 0.0001,
+    "earned_usdt": 0.2777,
+    "cum_usdt": 9.13
    }
   }
  ]
