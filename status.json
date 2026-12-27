@@ -5,25 +5,14 @@
    "entry_price": 63343.8,
    "ts": 1785638865.7271435
   },
+  "funding_earned": 9.241812756072,
+  "last_funding_ts": 1798329600001,
+  "btc_position": null,
+  "don_equity": 247.98653547999996,
+  "don_position": null,
   "sha_state": {
-   "qty": 0.005777390221882598,
-   "cash": 374.625
-  },
-  "don_equity": 481.88127639999993,
-  "btc_position": {
-   "qty": 0.006,
-   "entry_price": 73080.4,
-   "ts": 1787270724.966266
-  },
-  "funding_earned": 9.125217221183998,
-  "last_funding_ts": 1787443200000,
-  "don_position": {
-   "side": 1,
-   "qty": 0.012,
-   "entry": 68783.0,
-   "best": 78584.2,
-   "stop": 74897.3994882837,
-   "ts": 1787155521.9195483
+   "qty": 0.006686111499358836,
+   "cash": 329.75631779247465
   }
  },
  "events": [
@@ -650,6 +639,45 @@
     "rate": 0.0001,
     "earned_usdt": 0.2777,
     "cum_usdt": 9.13
+   }
+  },
+  {
+   "ts": "2026-12-27 00:52:44",
+   "kind": "FUNDING",
+   "detail": {
+    "rate": 6.566e-05,
+    "earned_usdt": 0.1166,
+    "cum_usdt": 9.24
+   }
+  },
+  {
+   "ts": "2026-12-27 00:52:48",
+   "kind": "EXIT_BTC",
+   "detail": {
+    "qty": 0.006,
+    "price": 49326.3,
+    "pnl_usdt": -142.52
+   }
+  },
+  {
+   "ts": "2026-12-27 00:52:51",
+   "kind": "DON_EXIT",
+   "detail": {
+    "reason": "stop",
+    "price": 49326.3,
+    "pnl_usdt": -233.89,
+    "equity": 247.99
+   }
+  },
+  {
+   "ts": "2026-12-27 00:52:52",
+   "kind": "SHA_REBAL",
+   "detail": {
+    "side": "매수",
+    "usdt": 44.82,
+    "price": 49326.3,
+    "w_before": 0.432,
+    "sleeve": 659.6
    }
   }
  ]
